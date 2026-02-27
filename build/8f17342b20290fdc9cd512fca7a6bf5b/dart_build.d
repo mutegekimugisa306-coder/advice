@@ -1,0 +1,1 @@
+ C:\\Users\\pc\\Desktop\\advice-main\\build\\8f17342b20290fdc9cd512fca7a6bf5b\\dart_build_result.json:  C:\\Users\\pc\\Desktop\\advice-main\\.dart_tool\\package_config.json C:\\Users\\pc\\Desktop\\advice-main\\pubspec.yaml C:\\Users\\pc\\flutter\\flutter\\bin\\cache\\dart-sdk\\version c:\\users\\pc\\desktop\\advice-main\\.dart_tool\\package_config.json
